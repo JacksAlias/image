@@ -1,0 +1,45 @@
+! ==================================================
+! UK STREAMING - LOW RISK BLOCKLIST
+! ITVX / CHANNEL 4 / MY5
+! Pi-hole v6
+! ==================================================
+
+
+! ==================================================
+! ITVX - ADVERTISING / MEASUREMENT
+! ==================================================
+
+||gtm.bde.itv.com^
+||ar.prd.content.itv.com^
+||recommendations.prd.user.itv.com^
+||ads.itv.com^
+||tom.itv.com^
+||itv-ads.aimatch.com^
+
+
+! ==================================================
+! CHANNEL 4 - ADVERTISING / MEASUREMENT
+! ==================================================
+
+||ads.channel4.com^
+||channel4.com.112.2o7.net^
+||monitor.channel4.com^
+||p.videologygroup.com^
+||securecdn.videologygroup.com^
+||webstat.channel4.com^
+||webstats.channel4.com^
+||ads-pres.channel4.com^
+||c4ads.2cnt.net^
+||cdn.ss.anno.channel4.com^
+
+
+! ==================================================
+! MY5 / CHANNEL 5 - ADVERTISING / MEASUREMENT
+! ==================================================
+
+||g3v-mir.fwgtm.akadns.net^
+
+
+! ==================================================
+! END OF LOW RISK LIST
+! ==================================================

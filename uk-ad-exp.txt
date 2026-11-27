@@ -1,0 +1,51 @@
+! ==================================================
+! UK STREAMING - RISKY / EXPERIMENTAL BLOCKLIST
+! ITVX / CHANNEL 4 / MY5
+! Pi-hole v6
+!
+! TEST INDIVIDUALLY
+! MAY CAUSE PLAYBACK OR APP FUNCTIONALITY ISSUES
+! ==================================================
+
+
+! ==================================================
+! ITVX - UNCERTAIN FUNCTIONALITY
+! ==================================================
+
+||cpt.itv.com^
+
+
+! ==================================================
+! CHANNEL 4 - POSSIBLE PLAYBACK DEPENDENCIES
+! ==================================================
+
+||c4smarttv.2cnt.net^
+||cdn.http.anno.channel4.com^
+||ic.channel4.com^
+||cf.http.anno.channel4.com^
+||et.channel4.com^
+||events.channel4.com^
+
+
+! ==================================================
+! CHANNEL 4 - ADDITIONAL ADVERTISING / TRACKING
+! ==================================================
+
+||2356e.v.fwmrm.net^
+||2a7e9.v.fwmrm.net^
+||trk-euwest.tidaltv.com^
+||sexperienceuk.channel4.com^
+
+
+! ==================================================
+! MY5 / CHANNEL 5 - PLATFORM SPECIFIC
+! ==================================================
+
+||c5ads.ott.skymedia.co.uk^
+||c5appletv.2cnt.net^
+||c5firetv.2cnt.net^
+
+
+! ==================================================
+! END OF RISKY LIST
+! ==================================================

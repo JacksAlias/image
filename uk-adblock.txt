@@ -1,0 +1,44 @@
+
+! ==========================================
+! ITVX — AD & MEASUREMENT HOSTS
+! ==========================================
+||gtm.bde.itv.com^
+||ar.prd.content.itv.com^
+||recommendations.prd.user.itv.com^
+||ads.itv.com^
+||cpt.itv.com^
+||tom.itv.com^
+||itv-ads.aimatch.com^
+
+! ==========================================
+! CHANNEL 4 / ALL 4 / 4oD — AD & MEASUREMENT HOSTS
+! ==========================================
+||ads.channel4.com^
+||c4smarttv.2cnt.net^
+||cdn.http.anno.channel4.com^
+||cdn.ss.anno.channel4.com^
+||channel4.com.112.2o7.net^
+||ic.channel4.com^
+||monitor.channel4.com^
+||p.videologygroup.com^
+||securecdn.videologygroup.com^
+||webstat.channel4.com^
+||webstats.channel4.com^
+||cf.http.anno.channel4.com^
+||cdn.http.anno.test.channel4.com^
+||et.channel4.com^
+||events.channel4.com^
+||ads-pres.channel4.com^
+||c4ads.2cnt.net^
+||2356e.v.fwmrm.net^
+||2a7e9.v.fwmrm.net^
+||trk-euwest.tidaltv.com^
+||sexperienceuk.channel4.com^
+
+! ==========================================
+! CHANNEL 5 / MY5 — AD & MEASUREMENT HOSTS
+! ==========================================
+||g3v-mir.fwgtm.akadns.net^
+||c5ads.ott.skymedia.co.uk^
+||c5appletv.2cnt.net^
+||c5firetv.2cnt.net^
